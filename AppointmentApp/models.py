@@ -52,3 +52,4 @@ class Appointment(models.Model):
     patient = models.ForeignKey(
         "AccountApp.Patient", on_delete=models.CASCADE, related_name="appointments"
     )
+  
