@@ -1,0 +1,7 @@
+<h1>RDV de {{ patient.username }}</h1>
+{% for d in listerendezvous %}
+<p>{{ d.reason }} - {{ d.appointment_date }}
+{{ d.status }}</p>
+{% empty %}
+<p>Aucun rendez-vous</p>
+{% endfor %}    
