@@ -18,9 +18,11 @@ from django.contrib import admin
 from django.urls import include, path
 from AccountApp.views import *
 
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('account/', include('AccountApp.urls')),
+    path('rdv/', include('AppointmentApp.urls')),
     
 ]
 

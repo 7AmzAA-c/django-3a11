@@ -1,9 +1,9 @@
 from django.contrib import admin
-from .models import User, Doctor, Patient, Specialty
+from .models import User, Doctor, Patient, Speciality
 #admin.site.register(User)
 #admin.site.register(Doctor)
 #admin.site.register(Patient)
-#admin.site.register(Specialty)
+#admin.site.register(Speciality)
 @admin.register(Patient)
 class PatientAdmin(admin.ModelAdmin):
     list_display = ('id', 'username', 'first_name', 'last_name', 'email', 'national_id', 'phone', 'birth_date')
@@ -22,8 +22,8 @@ class DoctorAdmin(admin.ModelAdmin):
         if not change:
             obj.set_password(obj.password)
         super().save_model(request, obj, form, change)
-@admin.register(Specialty)
-class SpecialtyAdmin(admin.ModelAdmin):
+@admin.register(Speciality)
+class SpecialityAdmin(admin.ModelAdmin):
     list_display = ('id', 'name')
     search_fields = ('name',)
 @admin.register(User)
